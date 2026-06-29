@@ -1,0 +1,6 @@
+{
+  "name": "News Portal with Entertainment Hub",
+  "description": "An SEO-friendly news website featuring diverse categories and high-quality articles, including a dedicated entertainment category with Winbox promotion and backlinks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
